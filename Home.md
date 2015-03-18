@@ -1,5 +1,23 @@
-オペレータ
+# 神衣万象(shinrabanshou)
 
+Common Lisp On-Memory Objective Graph Database.
+
+Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase を目指しています。
+
+>Contents
+>---
+>1. [[前口上]]
+>2. [[Vertex]]  
+>3. [[Edge]]  
+>4. [[Index]]  
+>5. [[Finder]]  
+>6. [[Traversals]]  
+>7. [[Service]]  
+>8. [[Query]]  
+>9. [[Printer]]  
+
+
+# オペレータ ※Old(整理中)
 ## ノード/エッジの作成/削除
 | 内容                                     | non exec-tran  | with exec-tran |
 |------------------------------------------|----------------|----------------|
@@ -22,26 +40,9 @@
 | get-from-node  | エッジの開始ノードを返します。           |
 | get-to-node    | エッジの終点ノードを返します。           |
 
-## ファインダー
-| operator    | description |
-|-------------|-------------|
-| get-r       |             |
-| get-r-edge  |             |
-| get-r-node  |             |
-|-------------|-------------|
-| find-r-edge |             |
-| find-r      |             |
-| find-r-node |             |
-
 ## インデックス(全面実装中)
 | operator      | arg                                 |
 |---------------|-------------------------------------|
 | create-index  | banshou user class-symbol slot-list |
 | remove-index  | banshou user class-symbol index     |
 | rebuild-index | banshou user class-symbol index     |
-
-## 印刷
-| operator        | arg                          |
-|-----------------|------------------------------|
-| print-root-list |                              |
-| print-user-list | ユーザーの一覧を印字します。 |
