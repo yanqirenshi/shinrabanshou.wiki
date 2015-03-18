@@ -1,5 +1,4 @@
-Common Lisp On-Memory Objective Graph Database.
-
+森羅万象とは Common Lisp On-Memory Objective Graph Database です。  
 Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase を目指しています。
 
 | Page       | Description            |
