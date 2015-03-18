@@ -16,6 +16,7 @@
 >   2.6. Property values can not be nested  
 >   2.7. Delete all properties from vertex  
 >   2.8. Delete a named property from a vertex  
+>3. Dictionary  
 
 # Vertex
 ## Create vertex
@@ -33,3 +34,4 @@
 ## Property values can not be nested
 ## Delete all properties from vertex
 ## Delete a named property from a vertex
+# Dictionary
