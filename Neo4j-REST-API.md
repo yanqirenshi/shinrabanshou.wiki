@@ -1,5 +1,30 @@
 host: http://localhost:7474 
 
+>Contents  
+- Transactional Cypher HTTP endpoint  
+- Authenticating  
+- Service root  
+- Streaming  
+- Legacy Cypher HTTP endpoint  
+- Property values  
+- Nodes  
+- Relationships  
+- Relationship types  
+- Node properties  
+- Relationship properties  
+- Node labels  
+- Node degree  
+- Indexing  
+- Constraints  
+- Traversals  
+- Graph Algorithms  
+- Batch operations  
+- Legacy indexing  
+- Unique Indexing  
+- Legacy Automatic Indexes  
+- Configurable Legacy Automatic Indexing  
+- WADL Support  
+
 # Transactional Cypher HTTP endpoint
 | method | uri                           |
 |--------|-------------------------------|
