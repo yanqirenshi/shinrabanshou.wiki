@@ -3,29 +3,29 @@ host: http://localhost:7474
 http://neo4j.com/docs/milestone/rest-api.html
 
 >Contents  
-- Transactional Cypher HTTP endpoint  
-- Authenticating  
-- Service root  
-- Streaming  
-- Legacy Cypher HTTP endpoint  
-- Property values  
-- Nodes  
-- Relationships  
-- Relationship types  
-- Node properties  
-- Relationship properties  
-- Node labels  
-- Node degree  
-- Indexing  
-- Constraints  
-- Traversals  
-- Graph Algorithms  
-- Batch operations  
-- Legacy indexing  
-- Unique Indexing  
-- Legacy Automatic Indexes  
-- Configurable Legacy Automatic Indexing  
-- WADL Support  
+- [_] Transactional Cypher HTTP endpoint  
+- [s] Authenticating  
+- [_] Service root  
+- [_] Streaming  
+- [_] Legacy Cypher HTTP endpoint  
+- [_] Property values  
+- [s] Nodes  
+- [s] Relationships  
+- [s] Relationship types  
+- [s] Node properties  
+- [_] Relationship properties  
+- [_] Node labels  
+- [_] Node degree  
+- [_] Indexing  
+- [_] Constraints  
+- [_] Traversals  
+- [_] Graph Algorithms  
+- [_] Batch operations  
+- [_] Legacy indexing  
+- [_] Unique Indexing  
+- [_] Legacy Automatic Indexes  
+- [_] Configurable Legacy Automatic Indexing  
+- [_] WADL Support  
 
 # Transactional Cypher HTTP endpoint
 | method | uri                           |
