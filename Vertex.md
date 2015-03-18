@@ -1,35 +1,35 @@
 >Contents
 >---
 >1. Vertex  
->   1.1. Create node  
->   1.2. Create node with properties  
->   1.3. Get node  
->   1.4. Get non-existent node  
->   1.5. Delete node  
->   1.6. Nodes with relationships cannot be deleted  
+>   1.1. Create vertex  
+>   1.2. Create vertex with properties  
+>   1.3. Get vertex  
+>   1.4. Get non-existent vertex  
+>   1.5. Delete vertex  
+>   1.6. Vertexs with relationships cannot be deleted  
 >2. Vertex properties  
->   2.1. Set property on node  
->   2.2. Update node properties  
->   2.3. Get properties for node  
->   2.4. Get property for node  
+>   2.1. Set property on vertex  
+>   2.2. Update vertex properties  
+>   2.3. Get properties for vertex  
+>   2.4. Get property for vertex  
 >   2.5. Property values can not be null  
 >   2.6. Property values can not be nested  
->   2.7. Delete all properties from node  
->   2.8. Delete a named property from a node  
+>   2.7. Delete all properties from vertex  
+>   2.8. Delete a named property from a vertex  
 
 # Vertex
-## Create node
-## Create node with properties
-## Get node
-## Get non-existent node
-## Delete node
-## Nodes with relationships cannot be deleted
+## Create vertex
+## Create vertex with properties
+## Get vertex
+## Get non-existent vertex
+## Delete vertex
+## Vertexs with relationships cannot be deleted
 # Vertex properties
-## Set property on node
-## Update node properties
-## Get properties for node
-## Get property for node
+## Set property on vertex
+## Update vertex properties
+## Get properties for vertex
+## Get property for vertex
 ## Property values can not be null
 ## Property values can not be nested
-## Delete all properties from node
-## Delete a named property from a node
+## Delete all properties from vertex
+## Delete a named property from a vertex
