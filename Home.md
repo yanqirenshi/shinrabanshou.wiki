@@ -34,10 +34,3 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 |----------------|------------------------------------------|
 | get-from-node  | エッジの開始ノードを返します。           |
 | get-to-node    | エッジの終点ノードを返します。           |
-
-## インデックス(全面実装中)
-| operator      | arg                                 |
-|---------------|-------------------------------------|
-| create-index  | banshou user class-symbol slot-list |
-| remove-index  | banshou user class-symbol index     |
-| rebuild-index | banshou user class-symbol index     |
