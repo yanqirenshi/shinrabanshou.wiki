@@ -23,8 +23,6 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 ## ノード/エッジの作成/削除
 | 内容                                     | non exec-tran  | with exec-tran |
 |------------------------------------------|----------------|----------------|
-| ノードの作成                             | tx-make-node   | make-node      |
-| ノードの削除                             | tx-delete-node | delete-node    |
 | エッジの作成                             | tx-make-edge   | make-edge      |
 | エッジの削除                             | tx-delete-edge | @dev           |
 | エッジの開始or終点のノードを変更します。 | tx-change-node | @dev           |
