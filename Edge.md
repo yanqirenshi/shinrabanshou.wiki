@@ -21,6 +21,7 @@
 >   2.4. Remove non-existent property from a edge  
 >   2.5. Remove properties from a non-existing edge  
 >   2.6. Remove property from a non-existing edge  
+>3. Dictionary
 
 # Edges
 ## Get edge by ID
@@ -44,3 +45,16 @@
 ## Remove non-existent property from a edge
 ## Remove properties from a non-existing edge
 ## Remove property from a non-existing edge
+
+# Dictionary
+| 内容                                     | non exec-tran  | with exec-tran |
+|------------------------------------------|----------------|----------------|
+| エッジの作成                             | tx-make-edge   | make-edge      |
+| エッジの削除                             | tx-delete-edge | @dev           |
+| エッジの開始or終点のノードを変更します。 | tx-change-node | @dev           |
+| エッジのエッジタイプを変更します。       | tx-change-type | @dev           |
+
+| operator       | description                              |
+|----------------|------------------------------------------|
+| get-from-node  | エッジの開始ノードを返します。           |
+| get-to-node    | エッジの終点ノードを返します。           |
