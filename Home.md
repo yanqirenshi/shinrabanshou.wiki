@@ -18,19 +18,3 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 | [[Service]]    |                        |
 | [[Query]]      |                        |
 | [[Printer]]    |                        |
-
-
-# オペレータ ※Old(整理中)
-## ノード/エッジの作成/削除
-| 内容                                     | non exec-tran  | with exec-tran |
-|------------------------------------------|----------------|----------------|
-| エッジの作成                             | tx-make-edge   | make-edge      |
-| エッジの削除                             | tx-delete-edge | @dev           |
-| エッジの開始or終点のノードを変更します。 | tx-change-node | @dev           |
-| エッジのエッジタイプを変更します。       | tx-change-type | @dev           |
-
-## エッジ
-| operator       | description                              |
-|----------------|------------------------------------------|
-| get-from-node  | エッジの開始ノードを返します。           |
-| get-to-node    | エッジの終点ノードを返します。           |
