@@ -4,17 +4,16 @@ Common Lisp On-Memory Objective Graph Database.
 
 Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase を目指しています。
 
->Contents
->---
->1. [[前口上]]
->2. [[Vertex]]  
->3. [[Edge]]  
->4. [[Index]]  
->5. [[Finder]]  
->6. [[Traversals]]  
->7. [[Service]]  
->8. [[Query]]  
->9. [[Printer]]  
+# Contents
+1. [[前口上]]
+2. [[Vertex]]
+3. [[Edge]]
+4. [[Index]]
+5. [[Finder]]
+6. [[Traversals]]
+7. [[Service]]
+8. [[Query]]
+9. [[Printer]]
 
 
 # オペレータ ※Old(整理中)
