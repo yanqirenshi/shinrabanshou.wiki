@@ -35,3 +35,7 @@
 ## Delete all properties from vertex
 ## Delete a named property from a vertex
 # Dictionary
+| 内容         | non exec-tran  | with exec-tran |
+|--------------|----------------|----------------|
+| ノードの作成 | tx-make-node   | make-node      |
+| ノードの削除 | tx-delete-node | delete-node    |
