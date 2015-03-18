@@ -4,7 +4,7 @@ http://neo4j.com/docs/milestone/rest-api.html
 
 >Contents  
 - [_] Transactional Cypher HTTP endpoint  
-- [s] Authenticating  
+- [w] Authenticating  
 - [_] Service root  
 - [_] Streaming  
 - [_] Legacy Cypher HTTP endpoint  
@@ -13,16 +13,16 @@ http://neo4j.com/docs/milestone/rest-api.html
 - [s] Relationships  
 - [s] Relationship types  
 - [s] Node properties  
-- [_] Relationship properties  
+- [s] Relationship properties  
 - [_] Node labels  
 - [_] Node degree  
-- [_] Indexing  
+- [w] Indexing  
 - [_] Constraints  
 - [_] Traversals  
 - [_] Graph Algorithms  
 - [_] Batch operations  
-- [_] Legacy indexing  
-- [_] Unique Indexing  
+- [w] Legacy indexing  
+- [w] Unique Indexing  
 - [_] Legacy Automatic Indexes  
 - [_] Configurable Legacy Automatic Indexing  
 - [_] WADL Support  
