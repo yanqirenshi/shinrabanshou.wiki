@@ -1,19 +1,22 @@
-# 神衣万象(shinrabanshou)
-
 Common Lisp On-Memory Objective Graph Database.
 
 Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase を目指しています。
 
-# Contents
-1. [[前口上]]
-2. [[Vertex]]
-3. [[Edge]]
-4. [[Index]]
-5. [[Finder]]
-6. [[Traversals]]
-7. [[Service]]
-8. [[Query]]
-9. [[Printer]]
+プロジェクト名は [キルラキル](http://www.kill-la-kill.jp/) に強く影響を受けています。
+
+詳細な情報は各ページを参照してください。
+
+| Page       | Description            |
+|------------|------------------------ |
+| [[前口上]]     | 細かい事をとうとうと。 |
+| [[Vertex]]     |                        |
+| [[Edge]]       |                        |
+| [[Index]]      |                        |
+| [[Finder]]     |                        |
+| [[Traversals]] |                        |
+| [[Service]]    |                        |
+| [[Query]]      |                        |
+| [[Printer]]    |                        |
 
 
 # オペレータ ※Old(整理中)
