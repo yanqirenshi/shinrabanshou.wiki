@@ -1,5 +1,7 @@
 host: http://localhost:7474 
 
+http://neo4j.com/docs/milestone/rest-api.html
+
 >Contents  
 - Transactional Cypher HTTP endpoint  
 - Authenticating  
