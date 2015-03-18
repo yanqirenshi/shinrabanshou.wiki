@@ -38,6 +38,7 @@
 >    5.1. Lookup list of properties being autoindexed  
 >    5.1. Add a property for autoindexing on nodes  
 >    5.1. Remove a property for autoindexing on nodes  
+> a. Dictionary
 
 # Indexing
 ## Create index
@@ -77,3 +78,10 @@
 ## Lookup list of properties being autoindexed
 ## Add a property for autoindexing on nodes
 ## Remove a property for autoindexing on nodes
+# Dictionary
+## インデックス(全面実装中)
+| operator      | arg                                 |
+|---------------|-------------------------------------|
+| create-index  | banshou user class-symbol slot-list |
+| remove-index  | banshou user class-symbol index     |
+| rebuild-index | banshou user class-symbol index     |
