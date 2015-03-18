@@ -9,7 +9,8 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 | Page       | Description            |
 |------------|------------------------ |
 | [[前口上]]     | 細かい事をとうとうと。 |
-| [[Vertex]]     |                        |
+| [[shinra]]     |                        |
+| [[banshou]]    |                        |
 | [[Edge]]       |                        |
 | [[Index]]      |                        |
 | [[Finder]]     |                        |
@@ -27,12 +28,6 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 | エッジの削除                             | tx-delete-edge | @dev           |
 | エッジの開始or終点のノードを変更します。 | tx-change-node | @dev           |
 | エッジのエッジタイプを変更します。       | tx-change-type | @dev           |
-
-## 述語
-| 対象                 | ノード | エッジ |
-|----------------------|--------|--------|
-| オブジェクトの型確認 | nodep  | edgep  |
-| pool上での存在確認   | existp | 同左   |
 
 ## エッジ
 | operator       | description                              |
