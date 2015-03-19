@@ -1,6 +1,6 @@
 >Contents
 >---
->1. Vertex  
+>1. Traversals 
 >   1.1. Traversal using a return filter  
 >   1.2. Return relationships from a traversal  
 >   1.3. Return paths from a traversal  
