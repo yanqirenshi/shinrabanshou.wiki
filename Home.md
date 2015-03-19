@@ -21,6 +21,7 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 | [[Index]]      |                                           |
 | [[Finder]]     |                                           |
 | [[Traversals]] |                                           |
+| [[Graph Algorithms]] |                                           |
 | [[Query]]      |                                           |
 | [[Printer]]    |                                           |
 
