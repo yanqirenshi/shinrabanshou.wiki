@@ -79,9 +79,8 @@
 ## Add a property for autoindexing on nodes
 ## Remove a property for autoindexing on nodes
 # Dictionary
-## インデックス(全面実装中)
-| operator      | arg                                 |
-|---------------|-------------------------------------|
-| create-index  | banshou user class-symbol slot-list |
-| remove-index  | banshou user class-symbol index     |
-| rebuild-index | banshou user class-symbol index     |
+| type             | symbol          |
+|------------------|-----------------|
+| generic function | [[create-index]]    |
+| generic function | [[remove-index]]    |
+| generic function | [[rebuild-index]]   |
