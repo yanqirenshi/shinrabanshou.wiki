@@ -1,11 +1,11 @@
 >Contents
 >---
 >1. Vertex  
->   1.1. クラス 
->   1.2. 述語
->   1.3. vertexの作成
->   1.4. vertexの作成とプロパティの設定
->   1.5. vertexの取得
+>   1.1. クラス  
+>   1.2. 述語  
+>   1.3. vertexの作成  
+>   1.4. vertexの作成とプロパティの設定  
+>   1.5. vertexの取得  
 >   1.6. Get non-existent vertex  
 >   1.7. Delete vertex  
 >   1.8. Vertexs with relationships cannot be deleted  
