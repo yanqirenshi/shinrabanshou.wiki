@@ -18,6 +18,9 @@
 
 ## Description
 
+## Examples
+None.
+
 ## Affected By
 None.
 
@@ -40,6 +43,9 @@ None.
 ## Slots
 
 ## Description
+
+## Examples
+None.
 
 ## See Also
 None.
