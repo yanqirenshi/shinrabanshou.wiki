@@ -1,5 +1,5 @@
-森羅万象とは Common Lisp On-Memory Objective Graph Database です。  
-Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase を目指しています。  
+森羅万象とは Common Lisp On-Memory Objective Graph Database です。
+Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase を目指しています。
 プロジェクトについての詳細は [[前口上]] を参照してください。
 
 >Contents
@@ -48,15 +48,15 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
          |========|            |=========|
          |--------|            |---------|
          +--------+            +---------+
-            ^                     ^
-            |                     |
-    +----------------+            |
-    |                |            |
- +--------+   +-------------+  +--------+
- | vertex |   | edge        |  | graph  |
- |========|   |=============|  |========|
- |--------|   |a from-id    |  |--------|
- +--------+   |a from-class |  +--------+
+            ^
+            |
+    +----------------+
+    |                |
+ +--------+   +-------------+
+ | vertex |   | edge        |
+ |========|   |=============|
+ |--------|   |a from-id    |
+ +--------+   |a from-class |
               |a to-id      |
               |a to-class   |
               |a type       |
