@@ -1,7 +1,7 @@
 **Generic Function tx-make-vertex**
 
 ## Syntax
-[[tx-make-vertex]] **graph vertex-class-symbol** &optional **slots-and-values** => **instance**
+[[tx-make-vertex]] _**graph vertex-class-symbol**_ &optional _**slots-and-values**_ => _**instance**_
 
 ## Method Signatures
 [[tx-make-vertex]] (graph banshou) (class-symbol symbol) &optional slots-and-values
@@ -24,7 +24,7 @@ None.
 None.
 
 ## See Also
-[[vertex]]
+[[vertex]] , [[make-vertex]]
 
 ## Notes
 None.
