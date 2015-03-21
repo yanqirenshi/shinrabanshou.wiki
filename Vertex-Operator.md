@@ -35,10 +35,10 @@
 ## vertexの取得
 [[v]]
 
-[[V]](g) = {v1, v2, v3}
-
 ```lisp
-(defun [[v]] (g &keyword query)
+V(g) = {v1, v2, v3}
+
+(defun v (g &keyword query)
 ```
 
 ## Get non-existent vertex
