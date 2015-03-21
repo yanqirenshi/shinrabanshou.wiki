@@ -10,11 +10,11 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 > 4. クラス構成
 
 # グラフ
-| Page            | Description                               |
-|-----------------|------------------------------------------- |
-| [[shinra Operator]] | グラフ要素(頂点/辺)のスーパークラスです。 |
-| [[Vertex Operator]] | [[グラフ理論]]における「頂点」です。          |
-| [[Edge Operator]]   | [[グラフ理論]]における「辺」です。            |
+| Page            | Description                           |
+|-----------------|---------------------------------------|
+| [[Vertex Operator]] | [[グラフ理論]]における「頂点」です。      |
+| [[Edge Operator]]   | [[グラフ理論]]における「辺」です。        |
+| [[banshou]]         | [[vertex]] と [[edge]] を管理するグラフです。 |
 
 # グラフ操作
 | Page       | Description                               |
@@ -29,7 +29,6 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 # システム
 | Page           | Description                            |
 |----------------|----------------------------------------|
-| [[banshou]]        | グラフ要素を保管するデータベースです。 |
 | [[Service]]        |                                        |
 | [[Authenticating]] |                                        |
 
