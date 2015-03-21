@@ -1,6 +1,6 @@
 **Generic Function delete-vertex**
 
-未実装
+未実装 ※[issue/40](https://github.com/yanqirenshi/shinrabanshou/issues/40)
 
 ## Syntax
 
