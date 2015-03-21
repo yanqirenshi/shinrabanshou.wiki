@@ -31,7 +31,7 @@ None.
 None.
 
 ## See Also
-None.
+[[vertex]], [[tx-make-vertex]], [[Vertex Operator]]
 
 ## Notes
 None.
