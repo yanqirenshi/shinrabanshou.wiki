@@ -1,10 +1,10 @@
-**Generic Function make-vertex**
+**Generic Function [[tx-make-vertex]]**
 
 ## Syntax
-[[make-vertex]] _**greph vertex-class-symbol**_ &optional _**slots-and-values**_
+[[tx-make-vertex]] _**greph vertex-class-symbol**_ &optional _**slots-and-values**_
 
 ## Method Signatures
-[[make-vertex]] _**(greph [[banshou]]) (vertex-class-symbol [symbol](http://www.lispworks.com/documentation/HyperSpec/Body/t_symbol.htm))**_ &optional _**slots-and-values**_
+[[tx-make-vertex]] _**(greph [[banshou]]) (vertex-class-symbol [symbol](http://www.lispworks.com/documentation/HyperSpec/Body/t_symbol.htm))**_ &optional _**slots-and-values**_
 
 ## Arguments and Values
 | arg                 | value                                                                             |
@@ -17,8 +17,8 @@
 ## Description
 vertex-class-symbol のインスタンスを生成します。
 
-このオペレータはトランザクションログを出力します。  
-トランザクションログを出力したいくない場合は [[make-vertex]] を利用してください。
+このオペレータはトランザクションログを出力しません。  
+トランザクションログを出力したい場合は [[make-vertex]] を利用してください。
 
 ## Examples
 None.
@@ -30,7 +30,7 @@ None.
 None.
 
 ## See Also
-None.
+[[vertex]] , [[make-vertex]] , [[Vertex Operator]]
 
 ## Notes
 None.
