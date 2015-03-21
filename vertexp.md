@@ -20,6 +20,9 @@ object が vertex オブジェクトかどうかを返します。
 
 class symbol が vertex かどうかも確認できます。
 
+## Examples
+None.
+
 ## Affected By
 
 ## Exceptional Situations
