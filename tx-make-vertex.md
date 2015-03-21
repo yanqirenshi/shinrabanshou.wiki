@@ -10,8 +10,8 @@
 | arg                 | value            |
 |---------------------|------------------|
 | graph               | [[banshou]] instance |
-| vertex-class-symbol | symbol           |
-| slots-and-values    | plist            |
+| vertex-class-symbol | [symbol](http://www.lispworks.com/documentation/HyperSpec/Body/t_symbol.htm)           |
+| slots-and-values    | [plist](http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_p.htm#plist)            |
 
 
 ## Description
