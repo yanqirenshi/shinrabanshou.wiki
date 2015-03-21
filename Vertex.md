@@ -11,6 +11,9 @@
 ## Description
 [[グラフ理論]]での頂点を表すクラスです。
 
+## Examples
+None.
+
 ## See Also
 [[Vertex Operator]]
 
