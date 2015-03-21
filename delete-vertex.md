@@ -1,5 +1,7 @@
 **Generic Function delete-vertex**
 
+未実装
+
 ## Syntax
 
 ## Method Signatures
