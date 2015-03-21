@@ -35,17 +35,17 @@
 ## vertexの取得
 [[v]]
 
-V(g) = {v1, v2, v3}
+[[V]](g) = {v1, v2, v3}
 
 ```lisp
-(defun v g &keyword query)
+(defun [[v]] (g &keyword query)
 ```
 
 ## Get non-existent vertex
 [[existp]]
 
 ## vertexの削除
-[[tx-delete-vertex]]
+[[tx-delete-vertex]] , [[delete-vertex]] 
 
 ## Vertexs with relationships cannot be deleted
 
@@ -60,9 +60,9 @@ V(g) = {v1, v2, v3}
 ## Delete a named property from a vertex
 
 # Dictionary
-| type             | symbol                      |
-|------------------|-----------------------------|
-| generic function | [[vertexp]]                     |
-| generic function | [[existp]]                      |
-| generic function | [[tx-make-vertex]], [[make-vertex]] |
-| generic function | [[tx-delete-vertex]],           |
+| type             | symbol                          |
+|------------------|---------------------------------|
+| generic function | [[vertexp]]                         |
+| generic function | [[existp]]                          |
+| generic function | [[tx-make-vertex]], [[make-vertex]]     |
+| generic function | [[tx-delete-vertex]], [[delete-vertex]] |
