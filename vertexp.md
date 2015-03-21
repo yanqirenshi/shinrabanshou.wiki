@@ -1,14 +1,14 @@
 **Generic Function VERTEXP**
 
 ## Syntax
-[[vertexp]] object => generalized-boolean
+[[vertexp]] object => [generalized-boolean](http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_g.htm#generalized_boolean)
 
 ## Method Signatures
 [[vertexp]] (obj)
 
 [[vertexp]] (object [[vertex]])
 
-[[vertexp]] (object [[symbol]])
+[[vertexp]] (object [symbol](http://www.lispworks.com/documentation/HyperSpec/Body/t_symbol.htm))
 
 ## Arguments and Values
 | arg    | value       |
