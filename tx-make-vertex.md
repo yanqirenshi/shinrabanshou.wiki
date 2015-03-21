@@ -20,6 +20,9 @@ vertex-class-symbol のインスタンスを生成します。
 このオペレータはトランザクションログを出力しません。
 トランザクションログを出力したい場合は [[make-vertex]] を利用してください。
 
+## Examples
+None.
+
 ## Affected By
 None.
 
