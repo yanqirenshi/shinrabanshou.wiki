@@ -23,7 +23,7 @@ None.
 None.
 
 ## See Also
-None.
+[[vertex]] , [[tx-delete-vertex]] , [[Vertex Operator]]
 
 ## Notes
 None.
