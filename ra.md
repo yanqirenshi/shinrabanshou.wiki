@@ -27,7 +27,11 @@ upanihad:meme
 None.
 
 ## See Also
-[[Edge]] , [[tx-make-edge]] , [[make-edge]]
+[[Edge]]  
+[[tx-make-edge]] , [[make-edge]]  
+[[get-from-vertex]] , [[get-to-vertex]]  
+[[tx-change-from-vertex]] , [[tx-change-from-vertex]]  
+[[tx-change-vertex]] , [[tx-change-type]]
 
 ## Notes
 None.
