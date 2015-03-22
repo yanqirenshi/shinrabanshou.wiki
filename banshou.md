@@ -1,7 +1,7 @@
 **Class SHIN**
 
 ## Class Precedence List
-upanihad:meme
+upanihad:pool
 
 ## Slots
 現在、スロットはありません。
