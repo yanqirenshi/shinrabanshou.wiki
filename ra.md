@@ -15,6 +15,11 @@ upanihad:meme
 ## Description
 [[グラフ理論]]の 辺(Edge) を表わすクラスです。
 
+森羅万象 の 羅 から来ています。
+>羅 ([Weblio](http://www.weblio.jp/content/%E7%BE%85))
+>---
+>【 羅 】 ［音］ ラ
+> つらねる。つらなる。 「 羅布 ・羅列 ・棋羅 ・森羅 」
 [[ra]] の作成は [[tx-make-edge]] , [[make-edge]] を利用します。  
 このとき、自動でインデックスが作成されます。
 
