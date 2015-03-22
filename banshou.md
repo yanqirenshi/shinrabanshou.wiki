@@ -20,7 +20,7 @@ upanihad:pool
 システムが管理する Root Object の一覧です。
 
 | root object     | type            | description                              |
-|-----------------+-----------------+------------------------------------------|
+|-----------------|-----------------|------------------------------------------|
 | ID-COUNTER      | Number          | Object の IDカウンタ。 Upanishad の機能  |
 | @vertex-classes | List            | Vertex のクラスリスト。                  |
 | @edge-classes   | List            | Edge のクラスリスト。                    |
@@ -30,8 +30,9 @@ upanihad:pool
 
 
 Vertex([[shin]]), Edge([[ra]]) の Root Object は以下のようになります。
+
 | root object           | type               | description |
-|-----------------------+--------------------+-------------|
+|-----------------------|--------------------|-------------|
 | {@SHIN}-ROOT          | List               |             |
 | {@SHIN}-ID-INDEX      | HASH-TABLE(EQL)    |             |
 | {@RA}-ROOT            | List               |             |
