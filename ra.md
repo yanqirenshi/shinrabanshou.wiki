@@ -4,14 +4,25 @@
 upanihad:meme
 
 ## Slots
+| slot       | accessor   | initarg     | initform |
+|------------|------------|-------------|----------|
+| from-id    | from-id    | :from-id    | nil      |
+| from-class | from-class | :from-class | nil      |
+| to-id      | to-id      | :to-id      | nil      |
+| to-class   | to-class   | :to-class   | nil      |
+| edge-type  | edge-type  | :edge-type  | nil      |
 
 ## Description
+[[グラフ理論]]の 辺(Edge) を表わすクラスです。
+
+[[ra]] の作成は [[tx-make-edge]] , [[make-edge]] を利用します。  
+このとき、自動でインデックスが作成されます。
 
 ## Examples
 None.
 
 ## See Also
-[[Edge]]
+[[Edge]] , [[tx-make-edge]] , [[make-edge]]
 
 ## Notes
 None.
