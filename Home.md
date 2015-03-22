@@ -15,7 +15,7 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 
 | name | class   | f | description             |
 |------|---------|---|-------------------------|
-| 神   | [[shin]]    | V | vertex のスーパークラス |
+| 森   | [[shin]]    | V | vertex のスーパークラス |
 | 羅   | [[ra]]      | E | edge のスーパークラス   |
 | 万象 | [[banshou]] | G | graph のスーパークラス  |
 
