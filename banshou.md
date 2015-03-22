@@ -21,10 +21,10 @@ upanihad:pool
 
 | root object     | type            | description                              |
 |-----------------|-----------------|------------------------------------------|
-| ID-COUNTER      | Number          | Object の IDカウンタ。 Upanishad の機能  |
+| ID-COUNTER      | Number          | Object の IDカウンタ。  |
 | @vertex-classes | List            | Vertex のクラスリスト。                  |
 | @edge-classes   | List            | Edge のクラスリスト。                    |
-| @lock-indexes   | List            | 削除不可のインデックスのリスト。(未実装) |
+| @lock-indexes   | List            | 削除不可のインデックスのリスト。 |
 | USER-ROOT       | List            | ユーザーのリスト                         |
 | USER-ID-INDEX   | HASH-TABLE(EQL) | ユーザーIDのインデックス                 |
 
@@ -45,7 +45,9 @@ Vertex([[shin]]), Edge([[ra]]) の Root Object は以下のようになります
 None.
 
 ## See Also
-None.
+[[shin]] , [[ra]]  
+[[make-banshou]]
+
 
 ## Notes
 None.
