@@ -22,24 +22,24 @@
 ## クラス / 述語
 |        | operetor | description |
 |--------|----------|-------------|
-| クラス | [[vertex]]   |             |
+| クラス | [[shin]]   |             |
 | 述語   | [[vertexp]]  |             |
 
 ## 作成
-[[tx-make-vertex]],[[make-vertex]] を利用して [[vertex]] を作成します。
+[[tx-make-vertex]],[[make-vertex]] を利用して [[shin]] を作成します。
 
 ## 取得
-[[v]] を利用して [[vertex]] を取得します。
+[[v]] を利用して [[shin]] を取得します。
 
-optional で query を指定することにより特定の [[vertex]] を取得することができます。
+optional で query を指定することにより特定の [[shin]] を取得することができます。
 
 ## Get non-existent vertex
-[[existp]] で [[vertex]] が存在するかを確認できます。(って必要か？これ)
+[[existp]] で [[shin]] が存在するかを確認できます。(って必要か？これ)
 
 ## vertexの削除
-[[tx-delete-vertex]] , [[delete-vertex]] を利用して [[vertex]] を削除することが出来ます。
+[[tx-delete-vertex]] , [[delete-vertex]] を利用して [[shin]] を削除することが出来ます。
 
-現時点(2015-3-21) では [[edge]] を持つ [[vertex]] は削除することは出来ません。  
+現時点(2015-3-21) では [[edge]] を持つ [[shin]] は削除することは出来ません。  
 今後、関係を持つ [[edge]] も併せて削除するような機能を実装予定です。※[issue/39](https://github.com/yanqirenshi/shinrabanshou/issues/39)
 
 ## プロパティの設定
