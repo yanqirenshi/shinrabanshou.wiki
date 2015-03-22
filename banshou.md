@@ -16,6 +16,30 @@ upanihad:pool
 
 [[Graph]] のスーパークラスです。
 
+### Root Object の概要
+システムが管理する Root Object の一覧です。
+
+| root object     | type            | description                              |
+|-----------------+-----------------+------------------------------------------|
+| ID-COUNTER      | Number          | Object の IDカウンタ。 Upanishad の機能  |
+| @vertex-classes | List            | Vertex のクラスリスト。                  |
+| @edge-classes   | List            | Edge のクラスリスト。                    |
+| @lock-indexes   | List            | 削除不可のインデックスのリスト。(未実装) |
+| USER-ROOT       | List            | ユーザーのリスト                         |
+| USER-ID-INDEX   | HASH-TABLE(EQL) | ユーザーIDのインデックス                 |
+
+
+Vertex([[shin]]), Edge([[ra]]) の Root Object は以下のようになります。
+| root object           | type               | description |
+|-----------------------+--------------------+-------------|
+| {@SHIN}-ROOT          | List               |             |
+| {@SHIN}-ID-INDEX      | HASH-TABLE(EQL)    |             |
+| {@RA}-ROOT            | List               |             |
+| {@RA}-ID-INDEX        | HASH-TABLE(EQL)    |             |
+| {@RA}-FROM-ID-INDEX   | HASH-TABLE(EQUALP) |             |
+| {@RA}-TO-ID-INDEX     | HASH-TABLE(EQUALP) |             |
+| {@RA}-EDGE-TYPE-INDEX | HASH-TABLE(EQUALP) |             |
+
 ## Examples
 None.
 
