@@ -28,8 +28,9 @@ None.
 
 ## See Also
 [[Edge]]  
-[[tx-make-edge]] , [[make-edge]]  
 [[get-from-vertex]] , [[get-to-vertex]]  
+[[tx-make-edge]] , [[make-edge]]  
+[[tx-delete-edge]] , [[delete-edge]]  
 [[tx-change-from-vertex]] , [[tx-change-from-vertex]]  
 [[tx-change-vertex]] , [[tx-change-type]]
 
