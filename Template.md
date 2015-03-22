@@ -41,6 +41,9 @@ None.
 ## Class Precedence List
 
 ## Slots
+| slot | accessor | reader | initarg | initform |
+|------|----------|--------|---------|----------|
+|      |          |        |         |          |
 
 ## Description
 
