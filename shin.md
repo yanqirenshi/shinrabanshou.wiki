@@ -15,7 +15,9 @@ upanihad:meme
 None.
 
 ## See Also
-[[Vertex]]
+[[Vertex]]  
+[[vertexp]] , [[existp]]  
+[[tx-make-vertex]] , [[make-vertex]]
 
 ## Notes
 None.
