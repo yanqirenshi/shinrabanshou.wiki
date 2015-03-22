@@ -1,10 +1,10 @@
-森羅万象とは Common Lisp On-Memory Objective Graph Database です。
-Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase を目指しています。
+森羅万象とは Common Lisp On-Memory Objective Graph Database です。  
+Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase を目指しています。  
 プロジェクトについての詳細は [[前口上]] を参照してください。
 
 >Contents
 >---
-> 1. 基本クラス構成
+> 1. クラス構成
 > 2. グラフ操作
 > 3. システム：万象([[banshou]]) 
 > 4. クラス図
@@ -17,6 +17,8 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 | 神   | [[shin]]    | V | vertex のスーパークラス |
 | 羅   | [[ra]]      | E | edge のスーパークラス   |
 | 万象 | [[banshou]] | G | graph のスーパークラス  |
+
+詳細なクラス構成は [[Class Diagram]] を参照してください。
 
 # グラフ操作
 | Page    | Description                                                                   |
@@ -32,40 +34,3 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 | [[Index]]          |             |
 | [[Service]]        |             |
 | [[Authenticating]] |             |
-
-# クラス構成
-```text
-         +--------+               +--------+
-         | meme   |               | pool   |
-         |========|               |========|
-         |--------|               |--------|
-         +--------+               +--------+
-            ^                        ^
-            |                        |             <<upanishad>>
-- - - - - - | - - - - - - - - - - - -|- - - - - - - - - - - - - - - - +
-            |                        |             <<shinrabanshou>>  |
-    +----------------+               |
-    |                |               |                                |
- +--------+   +-------------+     +---------+     .................
- | shin   |   | ra          |     | banshou |     :<Utility class>:   |
- |========|   |=============|     |=========|     :               :
- |--------|   |a from-id    |     |---------|     : +--------+    :   |
- +--------+   |a from-class |     +---------+     : | naming |    :
- super class  |a to-id      |     super class     : |========|    :   |
- or vertex    |a to-class   |     or graph        : |a code  |    :
-              |a type       |                     : |a name  |    :   |
-              |-------------|                     : |--------|    :
-              +-------------+                     : +--------+    :   |
-              super class                         :     ^         :
-              or edge                             :.....|.........:   |
-                                                        |
-                           .............................|..........   |
-                           : <Security>                 |         :   +- - - - - - - - - - -
-                           : +-----------+          +-----------+ :   |  <<takajin84key>>
-                           : | force     |<--:have--| user      | :
-                           : |===========|          |===========| :   |   +----------+
-                           : |-----------|          |a password |<<-------| password |
-                           : +-----------+          |-----------| :   |   +----------+
-                           :                        +-----------+ :
-                           :......................................:   |
-```
