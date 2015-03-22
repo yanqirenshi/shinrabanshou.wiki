@@ -7,7 +7,8 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 > 1. クラス構成
 > 2. グラフ操作
 > 3. システム：万象([[banshou]]) 
-> 4. クラス図
+> 4. クラス図  
+> 5. 当 Wiki の編集方法
 
 # クラス構成
 `G = (V, E)` を表すクラスです。
@@ -34,3 +35,7 @@ Common Lisp ネイティブでポータブルかつシンプルな GraphDatabase
 | [[Index]]          |             |
 | [[Service]]        |             |
 | [[Authenticating]] |             |
+
+# 当 Wiki の編集方法
+目下作成中。
+- ページのテンプレートは [[Template]] を利用してください。
