@@ -1,7 +1,7 @@
-**Class VERTEX**
+**Class SHIN**
 
 ## Class Precedence List
-[[shinra]]
+upanihad:meme
 
 ## Slots
 現在、スロットはありません。
@@ -15,7 +15,7 @@
 None.
 
 ## See Also
-[[Vertex Operator]]
+[[Vertex]]
 
 ## Notes
 None.
