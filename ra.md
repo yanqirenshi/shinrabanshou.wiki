@@ -1,4 +1,4 @@
-**Class edge**
+**Class RA**
 
 ## Class Precedence List
 
@@ -10,7 +10,7 @@
 None.
 
 ## See Also
-None.
+[[Edge]]
 
 ## Notes
 None.
