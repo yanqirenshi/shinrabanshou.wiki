@@ -6,11 +6,14 @@
 
 # Dictionary
 ## Operators
-| type             | symbol |
-|------------------|--------|
-| generic function | [[v]]      |
-| generic function | [[e]]      |
-| generic function | [[g]]      |
+| type             | symbol |                            |
+|------------------|--------|----------------------------|
+| generic function | [[v]]      | Vertex([[shin]])を取得します。 |
+| generic function | [[e]]      | Edge([[ra]])を取得します。     |
+| generic function | [[g]]      | これ、何しよ。。。         |
+| generic function | [[deg]]    | vertex の 次数を返します。 |
+
+
 
 ## Old Operators(整理予定)
 | type             | symbol        |
