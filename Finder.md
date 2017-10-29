@@ -18,10 +18,11 @@
 ## Old Operators
 
 | type             | symbol            |
-|------------------+-------------------|
+|------------------|-------------------|
 | generic function | [[get-r]]         |
 | generic function | [[get-r-edge]]    |
 | generic function | [[get-r-vertex]]  |
 | generic function | [[find-r]]        |
 | generic function | [[find-r-edge]]   |
 | generic function | [[find-r-vertex]] |
+
